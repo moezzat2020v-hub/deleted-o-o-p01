@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Asp.Net\\Ass-Opp-01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|d:\\asp.net\\ass-opp-01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|d:\\asp.net\\ass-opp-01\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|solutionrelative:deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|d:\\asp.net\\ass-opp-01\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|solutionrelative:shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|d:\\asp.net\\ass-opp-01\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2637F34C-F08C-39B5-AEB5-562F5151FEAB}|Ass-Opp-01.csproj|solutionrelative:deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass-Opp-01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass-Opp-01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T12:55:37.875Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass-Opp-01\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "DeliveryCenter.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass-Opp-01\\DeliveryCenter.cs",
+              "RelativeToolTip": "DeliveryCenter.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:05:30.335Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass-Opp-01\\Shipment.cs",
+              "RelativeDocumentMoniker": "Shipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass-Opp-01\\Shipment.cs",
+              "RelativeToolTip": "Shipment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:04:05.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass-Opp-01\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "DeliveryAddress.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass-Opp-01\\DeliveryAddress.cs",
+              "RelativeToolTip": "DeliveryAddress.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:01:42.41Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
